@@ -1,0 +1,11 @@
+C:\WORKSPACE\banco\cliente-service\src\main\java\com\banco\cliente\exception\ClienteDuplicadoException.java
+C:\WORKSPACE\banco\cliente-service\src\main\java\com\banco\cliente\model\Cliente.java
+C:\WORKSPACE\banco\cliente-service\src\main\java\com\banco\cliente\controller\ClienteController.java
+C:\WORKSPACE\banco\cliente-service\src\main\java\com\banco\cliente\exception\ClienteNotFoundException.java
+C:\WORKSPACE\banco\cliente-service\src\main\java\com\banco\cliente\config\OpenApiConfig.java
+C:\WORKSPACE\banco\cliente-service\src\main\java\com\banco\cliente\exception\GlobalExceptionHandler.java
+C:\WORKSPACE\banco\cliente-service\src\main\java\com\banco\cliente\ClienteServiceApplication.java
+C:\WORKSPACE\banco\cliente-service\src\main\java\com\banco\cliente\model\ClienteDTO.java
+C:\WORKSPACE\banco\cliente-service\src\main\java\com\banco\cliente\config\DatabaseConfig.java
+C:\WORKSPACE\banco\cliente-service\src\main\java\com\banco\cliente\repository\ClienteRepository.java
+C:\WORKSPACE\banco\cliente-service\src\main\java\com\banco\cliente\service\ClienteService.java
